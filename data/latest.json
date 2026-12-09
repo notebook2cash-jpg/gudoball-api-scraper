@@ -1,6 +1,6 @@
 {
   "source": "https://www.gudoball.club/",
-  "scraped_at": "2026-12-09T17:00:33.381216+07:00",
+  "scraped_at": "2026-12-09T18:00:31.975678+07:00",
   "sections": {
     "section_1_analysis_today": [],
     "section_2_tips_combo": {
@@ -9,25 +9,25 @@
         "rows": [
           {
             "ประเภท": "สเต็ป",
-            "Perzeus": "-",
+            "Perzeus": "เรอัล เบติส",
             "ก๊งฉิ่ม": "เรอัล มาดริด",
             "is_correct": false
           },
           {
             "ประเภท": "สเต็ป",
-            "Perzeus": "-",
+            "Perzeus": "พีเอสวี ไอนด์โฮเฟ่น",
             "ก๊งฉิ่ม": "เรอัล เบติส",
             "is_correct": false
           },
           {
             "ประเภท": "สเต็ป",
-            "Perzeus": "-",
+            "Perzeus": "เรอัล มาดริด",
             "ก๊งฉิ่ม": "ลีลล์",
             "is_correct": false
           },
           {
             "ประเภท": "เต็ง",
-            "Perzeus": "-",
+            "Perzeus": "แอลเอเอสเค ลินซ์",
             "ก๊งฉิ่ม": "ชักตาร์ โดเน็ตส์",
             "is_correct": false
           }
