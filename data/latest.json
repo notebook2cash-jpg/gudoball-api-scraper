@@ -1,6 +1,6 @@
 {
   "source": "https://www.gudoball.club/",
-  "scraped_at": "2026-12-24T16:00:35.281328+07:00",
+  "scraped_at": "2026-12-24T17:00:34.209381+07:00",
   "sections": {
     "section_1_analysis_today": [],
     "section_2_tips_combo": {
@@ -9,25 +9,25 @@
         "rows": [
           {
             "ประเภท": "สเต็ป",
-            "Perzeus": "-",
+            "Perzeus": "เซบัตสปอร์",
             "ก๊งฉิ่ม": "เซด เอฟซี",
             "is_correct": false
           },
           {
             "ประเภท": "สเต็ป",
-            "Perzeus": "-",
+            "Perzeus": "เอสคิเซไฮสปอร์",
             "ก๊งฉิ่ม": "ชลบุรี เอฟซี",
             "is_correct": false
           },
           {
             "ประเภท": "สเต็ป",
-            "Perzeus": "-",
+            "Perzeus": "ปัตตานี เอฟซี",
             "ก๊งฉิ่ม": "กัซเทป",
             "is_correct": false
           },
           {
             "ประเภท": "เต็ง",
-            "Perzeus": "-",
+            "Perzeus": "เคซิโอเรนกูคู",
             "ก๊งฉิ่ม": "เบซิคตัส",
             "is_correct": false
           }
