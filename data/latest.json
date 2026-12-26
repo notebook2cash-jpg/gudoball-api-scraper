@@ -1,6 +1,6 @@
 {
   "source": "https://www.gudoball.club/",
-  "scraped_at": "2026-12-26T16:00:31.680782+07:00",
+  "scraped_at": "2026-12-26T17:00:34.846068+07:00",
   "sections": {
     "section_1_analysis_today": [],
     "section_2_tips_combo": {
@@ -9,25 +9,25 @@
         "rows": [
           {
             "ประเภท": "สเต็ป",
-            "Perzeus": "-",
+            "Perzeus": "อ็อกซ์ฟอร์ด ยูไนเต็ด",
             "ก๊งฉิ่ม": "คลับบรูซ",
             "is_correct": false
           },
           {
             "ประเภท": "สเต็ป",
-            "Perzeus": "-",
+            "Perzeus": "ฟูแล่ม",
             "ก๊งฉิ่ม": "เอฟเวอร์ตัน",
             "is_correct": false
           },
           {
             "ประเภท": "สเต็ป",
-            "Perzeus": "-",
+            "Perzeus": "ฮัลล์ ซิตี้",
             "ก๊งฉิ่ม": "อ็อกซ์ฟอร์ด ยูไนเต็ด",
             "is_correct": false
           },
           {
             "ประเภท": "เต็ง",
-            "Perzeus": "-",
+            "Perzeus": "อิปสวิช ทาวน์",
             "ก๊งฉิ่ม": "เบรนท์ฟอร์ด",
             "is_correct": false
           }
